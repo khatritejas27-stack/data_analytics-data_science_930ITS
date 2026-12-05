@@ -1,0 +1,16 @@
+#2-dimentional array is also called matrix
+#2-dimentional array is as 2 dimention-array in python
+#2-dimentional array can be also called matrix and store data in 2-dimentional array
+#2-dimentional array is a rectagle  array of value that can be indeed and sliced just like list [[1,2],[2,3],[4,5]]
+# example of 2-dimention array
+
+import numpy as np 
+arr=np.array([[1,2],[3,4],[5,6]])
+print(arr)
+print("=====================")
+print(type(arr))
+print("========== check single value===========")
+
+print(arr[0])
+print(arr[2])
+print(arr[1]*5)

@@ -42,3 +42,5 @@ print("data fetched successfully \n",df)
 conn.commit()
 conn.close()
 
+
+ 
